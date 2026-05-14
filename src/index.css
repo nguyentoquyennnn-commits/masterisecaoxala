@@ -1,0 +1,21 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Be+Vietnam+Pro:wght@300;400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-brand-bg: #0A0B10;
+  --color-brand-surface: #161B22;
+  --color-brand-gold: #D4AF37;
+  --color-brand-cyan: #00F2FF;
+
+  --font-montserrat: 'Montserrat', sans-serif;
+  --font-be-vietnam: 'Be Vietnam Pro', sans-serif;
+}
+
+body {
+  background-color: var(--color-brand-bg);
+  color: white;
+  font-family: var(--font-be-vietnam);
+  overflow-x: hidden;
+  margin: 0;
+  padding: 0;
+}

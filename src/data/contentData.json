@@ -1,0 +1,282 @@
+{
+  "slides": [
+    {
+      "id": "S1",
+      "layout": "Hero",
+      "primaryTitle": "Dự án Masterise Cao Xà Lá",
+      "secondaryTitle": "Siêu dự án được mong chờ nhất tại quận Thanh Xuân, Hà Nội",
+      "bodyContent": "(hiện đang được thị trường gọi với tên thương mại tạm thời là Masteri Cao Xà Lá hoặc Hanoi Seasons Garden) là một trong những siêu dự án được mong chờ nhất tại quận Thanh Xuân, Hà Nội. Dưới đây là tổng hợp thông tin chi tiết và mới nhất tính đến năm 2026:",
+      "keyHighlights": [
+        "Tên thương mại tạm thời: Masteri Cao Xà Lá hoặc Hanoi Seasons Garden.",
+        "Vị trí: Quận Thanh Xuân, Hà Nội."
+      ],
+      "images": [
+        {
+          "id": 1,
+          "filename": "s1_hero_panorama_01.jpg",
+          "src": "/assets/s1_hero_panorama_01.jpg",
+          "position": "Background",
+          "ratio": "16:9",
+          "type": "JPG"
+        }
+      ]
+    },
+    {
+      "id": "S2",
+      "layout": "SplitDashboard",
+      "primaryTitle": "1. Thông tin tổng quan",
+      "secondaryTitle": "Quy mô và Đơn vị phát triển",
+      "bodyContent": "Chủ đầu tư: Masterise Homes. Vị trí: Số 233, 233B và 235 Nguyễn Trãi, Phường Thượng Đình, Quận Thanh Xuân, Hà Nội (đối diện Vinhomes Royal City). Quy mô: Khoảng 11,5 ha (trên quỹ đất cũ của nhà máy Xà phòng Hà Nội và Thuốc lá Thăng Long).",
+      "keyHighlights": [
+        "Chủ đầu tư: Masterise Homes.",
+        "Quy mô: 11,5 ha."
+      ],
+      "images": [
+        {
+          "id": 2,
+          "filename": "s2_masterplan_01.jpg",
+          "src": "/assets/s2_masterplan_01.jpg",
+          "position": "Left",
+          "ratio": "4:3",
+          "type": "JPG"
+        },
+        {
+          "id": 3,
+          "filename": "s2_logo_masterise_02.png",
+          "src": "/assets/s2_logo_masterise_02.png",
+          "position": "TopRight",
+          "ratio": "1:1",
+          "type": "PNG"
+        }
+      ]
+    },
+    {
+      "id": "S3",
+      "layout": "SplitDashboardInverted",
+      "primaryTitle": "Thông số kỹ thuật & Pháp lý",
+      "secondaryTitle": "Quy mô tháp căn hộ và quyền sở hữu",
+      "bodyContent": "Số lượng tòa tháp: 10 tòa căn hộ cao từ 35 đến 46 tầng. Số lượng sản phẩm: Khoảng hơn 6.000 căn hộ cao cấp. Pháp lý: Sở hữu lâu dài (người Việt Nam) và 50 năm (người nước ngoài).",
+      "keyHighlights": [
+        "10 tòa căn hộ (35 - 46 tầng).",
+        "Hơn 6.000 căn hộ cao cấp.",
+        "Pháp lý: Sở hữu lâu dài/50 năm."
+      ],
+      "images": [
+        {
+          "id": 4,
+          "filename": "s3_towers_perspective_01.jpg",
+          "src": "/assets/s3_towers_perspective_01.jpg",
+          "position": "Right",
+          "ratio": "4:5",
+          "type": "JPG"
+        },
+        {
+          "id": 5,
+          "filename": "s3_legal_icon_02.svg",
+          "src": "/assets/s3_legal_icon_02.svg",
+          "position": "Icon",
+          "ratio": "1:1",
+          "type": "SVG"
+        }
+      ]
+    },
+    {
+      "id": "S4",
+      "layout": "AdaptiveShowcase",
+      "primaryTitle": "2. Vị trí \"Vàng\" và Kết nối giao thông",
+      "secondaryTitle": "Quỹ đất \"kim cương\" tại lõi nội đô Hà Nội",
+      "bodyContent": "Dự án được đánh giá là quỹ đất \"kim cương\" còn sót lại tại lõi nội đô Hà Nội với khả năng kết nối cực kỳ thuận tiện: Giao thông công cộng: Nằm sát ga Thượng Đình của tuyến Metro 2A Cát Linh – Hà Đông.",
+      "keyHighlights": [
+        "Sát ga Thượng Đình (Metro 2A).",
+        "Vị trí trung tâm quận Thanh Xuân."
+      ],
+      "images": [
+        {
+          "id": 6,
+          "filename": "s4_location_map_01.jpg",
+          "src": "/assets/s4_location_map_01.jpg",
+          "position": "BackgroundLeft",
+          "ratio": "1:1",
+          "type": "JPG"
+        },
+        {
+          "id": 7,
+          "filename": "s4_metro_station_02.jpg",
+          "src": "/assets/s4_metro_station_02.jpg",
+          "position": "SmallBox",
+          "ratio": "16:9",
+          "type": "JPG"
+        }
+      ]
+    },
+    {
+      "id": "S5",
+      "layout": "BentoGrid",
+      "primaryTitle": "Tâm điểm kết nối vùng",
+      "secondaryTitle": "Tiện ích ngoại khu và hạ tầng huyết mạch",
+      "bodyContent": "Liên kết vùng: Đối diện Royal City, cách Ngã Tư Sở khoảng 500m. Bán kính 1-2km hội tụ nhiều trường đại học lớn (ĐH Quốc gia Hà Nội, ĐH Hà Nội, ĐH Y...) và các bệnh viện trung ương. Kết nối trực tiếp với các trục đường huyết mạch: Vành đai 2, Vành đai 2.5 và Vành đai 3.",
+      "keyHighlights": [
+        "Cách Ngã Tư Sở 500m.",
+        "Hệ thống Vành đai 2, 2.5, 3."
+      ],
+      "images": [
+        {
+          "id": 8,
+          "filename": "s5_university_connection_01.jpg",
+          "src": "/assets/s5_university_connection_01.jpg",
+          "position": "BentoBox1",
+          "ratio": "1:1",
+          "type": "JPG"
+        },
+        {
+          "id": 9,
+          "filename": "s5_hospital_connection_02.jpg",
+          "src": "/assets/s5_hospital_connection_02.jpg",
+          "position": "BentoBox2",
+          "ratio": "1:1",
+          "type": "JPG"
+        },
+        {
+          "id": 10,
+          "filename": "s5_ringroad_transport_03.jpg",
+          "src": "/assets/s5_ringroad_transport_03.jpg",
+          "position": "BentoBox3",
+          "ratio": "16:9",
+          "type": "JPG"
+        }
+      ]
+    },
+    {
+      "id": "S6",
+      "layout": "SplitDashboard",
+      "primaryTitle": "3. Sản phẩm và Thiết kế",
+      "secondaryTitle": "Masteri Collection & Lumière Series",
+      "bodyContent": "Dự án được phát triển theo hai dòng thương hiệu cao cấp của Masterise Homes là Masteri Collection và Lumière Series, với các loại hình căn hộ đa dạng: Studio: ~31m². Căn hộ 1PN - 4PN: Diện tích từ 43m² đến hơn 150m². Sản phẩm đặc biệt: Duplex, Penthouse (diện tích từ 200m² - 300m²).",
+      "keyHighlights": [
+        "Dòng Masteri Collection và Lumière Series.",
+        "Cơ cấu: Studio, 1PN-4PN, Duplex, Penthouse."
+      ],
+      "images": [
+        {
+          "id": 11,
+          "filename": "s6_masteri_collection_01.jpg",
+          "src": "/assets/s6_masteri_collection_01.jpg",
+          "position": "SplitLeft",
+          "ratio": "9:16",
+          "type": "JPG"
+        },
+        {
+          "id": 12,
+          "filename": "s6_lumiere_series_02.jpg",
+          "src": "/assets/s6_lumiere_series_02.jpg",
+          "position": "SplitRight",
+          "ratio": "9:16",
+          "type": "JPG"
+        }
+      ]
+    },
+    {
+      "id": "S7",
+      "layout": "BentoGrid",
+      "primaryTitle": "Tiêu chuẩn bàn giao & 4. Hệ thống tiện ích \"All-in-one\"",
+      "secondaryTitle": "Đẳng cấp 5 sao và công nghệ hiện đại",
+      "bodyContent": "Tiêu chuẩn bàn giao: Nội thất cao cấp chuẩn quốc tế với kính Low-E chạm trần, thiết bị vệ sinh và bếp từ các thương hiệu hàng đầu thế giới. Dự án sở hữu hệ sinh thái tiện ích khép kín, hiện đại theo tiêu chuẩn khách sạn 5 sao: Tiện ích nội khu: Clubhouse, bể bơi bốn mùa ngoài trời và trong nhà, phòng Gym/Yoga, vườn thượng uyển (Sky Garden), khu vui chơi trẻ em, và hệ thống an ninh đa lớp 24/7.",
+      "keyHighlights": [
+        "Kính Low-E chạm trần.",
+        "Tiện ích: Clubhouse, Bể bơi, Sky Garden."
+      ],
+      "images": [
+        {
+          "id": 13,
+          "filename": "s7_low_e_glass_01.jpg",
+          "src": "/assets/s7_low_e_glass_01.jpg",
+          "position": "BentoLarge",
+          "ratio": "4:5",
+          "type": "JPG"
+        },
+        {
+          "id": 14,
+          "filename": "s7_luxury_kitchen_02.jpg",
+          "src": "/assets/s7_luxury_kitchen_02.jpg",
+          "position": "BentoSmall",
+          "ratio": "1:1",
+          "type": "JPG"
+        },
+        {
+          "id": 15,
+          "filename": "s7_infinity_pool_03.jpg",
+          "src": "/assets/s7_infinity_pool_03.jpg",
+          "position": "BentoMedium",
+          "ratio": "16:9",
+          "type": "JPG"
+        }
+      ]
+    },
+    {
+      "id": "S8",
+      "layout": "SplitDashboardInverted",
+      "primaryTitle": "Công nghệ vận hành & 5. Giá bán tham khảo (Thị trường 2026)",
+      "secondaryTitle": "Phân khúc hạng sang và quản lý thông minh",
+      "bodyContent": "Giáo dục & Thương mại: Tích hợp trường học quốc tế ngay trong khuôn viên và khu Shophouse khối đế sầm uất. Công nghệ: Ứng dụng AI trong quản lý vận hành, bãi đỗ xe thông minh và nhận diện khuôn mặt. Mức giá dự kiến cho dự án này đang ở mức cao kỷ lục trong khu vực Thanh Xuân, phản ánh vị trí và phân khúc hạng sang: Giá rumor (tin đồn): Dao động từ 180 - 200+ triệu/m². Giá căn hộ: Căn 1PN có thể từ 9 tỷ đồng, căn 2PN từ 12-15 tỷ đồng tùy vị trí và diện tích.",
+      "keyHighlights": [
+        "Quản lý bằng AI & Nhận diện khuôn mặt.",
+        "Giá từ 122 triệu/m²."
+      ],
+      "images": [
+        {
+          "id": 16,
+          "filename": "s8_ai_smart_parking_01.jpg",
+          "src": "/assets/s8_ai_smart_parking_01.jpg",
+          "position": "Left",
+          "ratio": "1:1",
+          "type": "JPG"
+        },
+        {
+          "id": 17,
+          "filename": "s8_shophouse_commercial_02.jpg",
+          "src": "/assets/s8_shophouse_commercial_02.jpg",
+          "position": "RightTop",
+          "ratio": "16:9",
+          "type": "JPG"
+        },
+        {
+          "id": 18,
+          "filename": "s8_pricing_infographic_03.png",
+          "src": "/assets/s8_pricing_infographic_03.png",
+          "position": "RightBottom",
+          "ratio": "16:9",
+          "type": "PNG"
+        }
+      ]
+    },
+    {
+      "id": "S9",
+      "layout": "Hero",
+      "primaryTitle": "Tiến độ thi công & Thông báo quan trọng",
+      "secondaryTitle": "Lộ trình bàn giao và theo dõi thông tin",
+      "bodyContent": "Tiến độ: Đã chính thức động thổ vào tháng 04/2026. Dự kiến bàn giao vào Quý I/2028. Lưu ý: Hiện tại dự án đang trong giai đoạn đầu triển khai, tên thương mại chính thức và bảng giá chi tiết từng đợt mở bán sẽ được Masterise Homes công bố theo lộ trình. Bạn nên theo dõi sát các thông tin từ đại lý phân phối chính thức để có con số chính xác nhất.",
+      "keyHighlights": [
+        "Động thổ: 04/2026.",
+        "Bàn giao dự kiến: Quý I/2028."
+      ],
+      "images": [
+        {
+          "id": 19,
+          "filename": "s9_construction_site_01.jpg",
+          "src": "/assets/s9_construction_site_01.jpg",
+          "position": "Background",
+          "ratio": "16:9",
+          "type": "JPG"
+        },
+        {
+          "id": 20,
+          "filename": "s9_qr_contact_02.png",
+          "src": "/assets/s9_qr_contact_02.png",
+          "position": "BottomRight",
+          "ratio": "1:1",
+          "type": "PNG"
+        }
+      ]
+    }
+  ]
+}
